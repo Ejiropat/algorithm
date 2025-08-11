@@ -1,0 +1,33 @@
+Algorithm: SentenceAnalysis
+
+Variables:
+    lengthCounter : integer
+    wordCounter : integer
+    vowelCounter : integer
+    c : character
+
+Begin
+    lengthCounter ← 0
+    wordCounter ← 1
+    vowelCounter ← 0
+
+    Read(c)   // Read first character
+
+    While c ≠ '.' Do
+        lengthCounter ← lengthCounter + 1
+
+        If c ∈ {'a','e','i','o','u','A','E','I','O','U'} Then
+            vowelCounter ← vowelCounter + 1
+        EndIf
+
+        If c = ' ' Then
+            wordCounter ← wordCounter + 1
+        End-If
+
+        Read(c)  // Read next character
+    End-While
+
+    Write "Length = ", lengthCounter
+    Write "Words = ", wordCounter
+    Write "Vowels = ", vowelCounter
+End
